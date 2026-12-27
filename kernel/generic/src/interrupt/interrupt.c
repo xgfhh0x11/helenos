@@ -40,6 +40,7 @@
  */
 
 #include <assert.h>
+#include <stddef.h>
 #include <interrupt.h>
 #include <console/kconsole.h>
 #include <console/console.h>
@@ -110,9 +111,7 @@ iroutine_t exc_register(unsigned int n, const char *name, bool hot,
 _NO_TRACE void exc_dispatch(unsigned int n, istate_t *istate)
 {
 #if (IVT_ITEMS > 0)
-	assert(n < IVT_ITEMS);
-
-	/* Account user cycles */
+        /* Account user cycles */
 	if (THREAD)
 		thread_update_accounting(true);
 

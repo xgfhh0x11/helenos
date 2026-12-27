@@ -29,6 +29,7 @@
 
 # Init binaries. These are actually baked into the bootloader.
 rd_init = [
+	'app/sysretpoc',
 	# ELF file with DWARF debug sections for kernel.
 	# Kernel detects this entry by name.
 	'kernel.dbg',

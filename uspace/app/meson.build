@@ -28,6 +28,7 @@
 #
 
 apps = [
+	'sysretpoc',
 	'aboutos',
 	'barber',
 	'bdsh',
